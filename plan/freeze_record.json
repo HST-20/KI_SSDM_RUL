@@ -1,0 +1,56 @@
+{
+    "study":  "KI-SSDM v19, families A and C",
+    "rehearsal":  false,
+    "frozenAt":  "2026-12-03 14:32:38 +05:30",
+    "plan":  "KI-SSDM_v19_analysis_plan_v1.0.pdf",
+    "planSHA256":  "1a1d54a1b7095f4297390e4db266147f54f7927ad41c7ef31655600c293b3e9d",
+    "confirmSeed":  438129825,
+    "studyCSeed":  738129832,
+    "codeFolder":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data",
+    "files":  {
+                  "KI_SSDM_v19.m":  "ca59c97499e817cd30e192217c51e2502c959013455961cc21959eb45d18a09f",
+                  "v19_analysis_A.m":  "3b2027f9cd900dedd936603df08ac1a02b94596ce381f1b3bf311961853cd396",
+                  "v19_secondary_A.m":  "ca29cb7d24702743c3e605668a6e4bb8645a8e55042706ab88ea75f6892dec45",
+                  "v19_analysis_C.m":  "b2fd42702f299243ce577c837d109cdb32d30f46d7de2e1ce500e7b59e3c2e72",
+                  "v19_confirm_analysis.m":  "56ee875d9de312d29fde15dd3c8562af3cf2b6bb0f137f32e62df716c9c48697",
+                  "v19_freeze.ps1":  "faac053da6f5fcd7c20734699f78b0b412d763ee5b6e227d9c37d3793d760b7a",
+                  "v19_confirm.ps1":  "1d5ae4763aff69a8c277cb32d8359da4a63b439f93eda36b8f95b8d9cf552477"
+              },
+    "runs":  [
+                 {
+                     "name":  "A",
+                     "mode":  "bench_confirm",
+                     "cells":  142,
+                     "dir":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data\\runs\\v19_confirm_A",
+                     "extra":  ""
+                 },
+                 {
+                     "name":  "C",
+                     "mode":  "censoring_confirm",
+                     "cells":  190,
+                     "dir":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data\\runs\\v19_confirm_C",
+                     "extra":  ""
+                 },
+                 {
+                     "name":  "C_exact",
+                     "mode":  "censoring_confirm",
+                     "cells":  20,
+                     "dir":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data\\runs\\v19_confirm_C_exact",
+                     "extra":  ",\u0027studyCLaws\u0027,{{\u0027fatigue_matched\u0027}},\u0027studyCFailures\u0027,[3 0],\u0027studyCFleetsPerLaw\u0027,10,\u0027studyCCatalogueErrorSD\u0027,0,\u0027studyCCatalogueBias\u0027,0"
+                 },
+                 {
+                     "name":  "C_fast2",
+                     "mode":  "censoring_confirm",
+                     "cells":  20,
+                     "dir":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data\\runs\\v19_confirm_C_fast2",
+                     "extra":  ",\u0027studyCLaws\u0027,{{\u0027fatigue_matched\u0027}},\u0027studyCFailures\u0027,[3 0],\u0027studyCFleetsPerLaw\u0027,10,\u0027studyCCatalogueErrorSD\u0027,0,\u0027studyCCatalogueBias\u0027,log(2)"
+                 },
+                 {
+                     "name":  "C_slow2",
+                     "mode":  "censoring_confirm",
+                     "cells":  20,
+                     "dir":  "C:\\Users\\harit\\Desktop\\FD_ALT_DATA\\Vibration Data\\runs\\v19_confirm_C_slow2",
+                     "extra":  ",\u0027studyCLaws\u0027,{{\u0027fatigue_matched\u0027}},\u0027studyCFailures\u0027,[3 0],\u0027studyCFleetsPerLaw\u0027,10,\u0027studyCCatalogueErrorSD\u0027,0,\u0027studyCCatalogueBias\u0027,-log(2)"
+                 }
+             ]
+}
