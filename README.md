@@ -1,6 +1,6 @@
 # KI-SSDM: code, results and reproducibility package
 
-**Fleet-level competing-risk state-space modelling of ball-screw fatigue and wear with calibrated remaining-life bounds**
+**Knowledge-informed competing-risk state-space model for remaining useful life prediction of ball-screw fleets under fatigue and wear**
 
 Harikrishna S. Thota<sup>1</sup>, P. S. Saikrishna<sup>2</sup>, Nagahanumaiah<sup>1</sup>
 
@@ -322,15 +322,15 @@ The confirmatory studies took 351 core-hours on two 12-core Intel Xeon Silver 42
 
 Please cite the article (the full reference will be added here on publication):
 
-> H. S. Thota, P. S. Saikrishna, Nagahanumaiah. Fleet-level competing-risk state-space modelling of ball-screw fatigue and wear with calibrated remaining-life bounds.
+> H. S. Thota, P. S. Saikrishna, Nagahanumaiah. Knowledge-informed competing-risk state-space model for remaining useful life prediction of ball-screw fleets under fatigue and wear.
 
 and, for the code and results:
 
 ```bibtex
 @misc{Thota_KISSDM_code,
   author       = {Thota, Harikrishna S. and Saikrishna, P. S. and {Nagahanumaiah}},
-  title        = {{KI-SSDM}: code, results and reproducibility package for fleet-level competing-risk
-                  state-space modelling of ball-screw fatigue and wear},
+  title        = {{KI-SSDM}: code, results and reproducibility package for a knowledge-informed competing-risk state-space model
+                  for remaining useful life prediction of ball-screw fleets},
   year         = {2026},
   howpublished = {\url{https://github.com/HST-20/KI_SSDM_RUL}}
 }
