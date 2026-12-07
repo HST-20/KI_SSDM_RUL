@@ -9,6 +9,8 @@ Harikrishna S. Thota<sup>1</sup>, P. S. Saikrishna<sup>2</sup>, Nagahanumaiah<su
 
 This repository holds everything needed to check the results of the article above: the evaluated MATLAB code, the analysis plan that was fixed before the confirmatory runs, every test forecast, all result tables, and the programs that recompute the hypotheses and rebuild the figures and tables. **All data are simulated.** The repository contains no bench telemetry.
 
+> **Archived copy.** Zenodo, DOI [10.5281/zenodo.24934125](https://doi.org/10.5281/zenodo.24934125) (all versions; version 1.0: [10.5281/zenodo.24934126](https://doi.org/10.5281/zenodo.24934126)). Please cite the archived copy.
+
 > **Status.** Confirmatory studies: complete. Post-hoc analyses: the descriptive analyses D1 and D2 are complete; the refits R1–R3 are still running, and their results will be added to `posthoc/`.
 
 ## Contents
@@ -332,7 +334,9 @@ and, for the code and results:
   title        = {{KI-SSDM}: code, results and reproducibility package for a knowledge-informed competing-risk state-space model
                   for remaining useful life prediction of ball-screw fleets},
   year         = {2026},
-  howpublished = {\url{https://github.com/HST-20/KI_SSDM_RUL}}
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.24934125},
+  howpublished = {\url{https://doi.org/10.5281/zenodo.24934125}}
 }
 ```
 
