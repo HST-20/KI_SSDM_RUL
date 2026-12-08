@@ -11,7 +11,7 @@ This repository holds everything needed to check the results of the article abov
 
 > **Archived copy.** Zenodo, DOI [10.5281/zenodo.24934125](https://doi.org/10.5281/zenodo.24934125) (all versions; version 1.0: [10.5281/zenodo.24934126](https://doi.org/10.5281/zenodo.24934126)). Please cite the archived copy.
 
-> **Status.** Confirmatory studies: complete. Post-hoc analyses: the descriptive analyses D1 and D2 are complete; the refits R1–R3 are still running, and their results will be added to `posthoc/`.
+> **Status.** Confirmatory studies and post-hoc analyses (D1, D2, R1–R3): complete.
 
 ## Contents
 
@@ -122,7 +122,7 @@ KI_SSDM_RUL/
 | `posthoc/POSTHOC_PLAN.md` | Specification of the post-hoc analyses, written before they were run |
 | `posthoc/ph1_paired_failures.m` (+ `.csv`) | D1: paired comparison of the error with f and with 24 observed training failures |
 | `posthoc/ph3_decision_extras.m` (+ `ph3_*.csv`, `.mat`, log) | D2: decision layer: rank existence, paired cost differences, restricted level grid, calibration on censored units |
-| `posthoc/ph_worker.m`, `ph4_refits_summary.m` | R1–R3: farm worker of the refits and their summary against the frozen results |
+| `posthoc/ph_worker.m`, `ph4_refits_summary.m` (+ `ph4_*.csv`, `refits/`) | R1–R3: farm worker of the refits, their result tables, and their summary against the frozen results |
 | `posthoc/code/KI_SSDM_posthoc.m` | Option-gated copy of the evaluated code; with all options at their defaults it reproduces the confirmatory computations |
 
 ## 5. Requirements
@@ -231,10 +231,12 @@ The post-hoc analyses were specified in `posthoc/POSTHOC_PLAN.md` before they we
 |---|---|---|---|
 | D1 Paired failure counts | `ph1_paired_failures.m` | `ph1_paired_failures.csv` | `StudyC_metrics.csv`, included as `outputs/censoring/StudyC_metrics.csv` |
 | D2 Decision layer | `ph3_decision_extras.m` | `ph3_counts.csv`, `ph3_costs.csv`, `ph3_differences.csv`, `ph3_censored.csv`, `ph3_results.mat`, `ph3_log.txt` | Evaluated code and complete benchmark run folder (not included) |
-| R1 Competing clocks, robustness | `ph_worker.m` | to be added | Option-gated code; frozen stages of the benchmark (not included) |
-| R2 Two usage clocks | `ph_worker.m` | to be added | as R1 |
-| R3 Observability stress (noise ×2, ×4, correlated channels, late onset) | `ph_worker.m` | to be added | Option-gated code |
-| Summary of R1–R3 | `ph4_refits_summary.m` | to be added | Refit outputs and the frozen result tables |
+| R1 Competing clocks, robustness | `ph_worker.m` | `refits/B1_competing_robust/` | Option-gated code; frozen stages of the benchmark (not included) |
+| R2 Two usage clocks | `ph_worker.m` | `refits/B2_usage_clocks/` | as R1 |
+| R3 Observability stress (noise ×2, ×4, correlated channels, late onset; B3e: unchanged reproduction) | `ph_worker.m` | `refits/B3a_noise2/` … `refits/B3e_check/` | Option-gated code |
+| Summary of R1–R3 | `ph4_refits_summary.m` | `ph4_R1R2.csv`, `ph4_R2vsR1.csv`, `ph4_R3.csv` | Refit outputs (`refits/`) and the frozen result tables |
+
+**Refit results (R1–R3).** Relaxing the fatigue-frailty bound and retaining all competing fits (R1) lowered the KI-SSDM error by 10% (S7) and 5% (S8). Replacing both physical exposures by revolutions (R2) raised it again by 13% and 8%. Doubling and quadrupling the channel noise raised the error by 61% and 125%, correlated channel errors (0.8) by 23%, and a damage signature visible only above D = 0.5 tripled it; calibrated coverage stayed at 0.90–0.95. The unchanged reproduction (B3e) matched the confirmatory forecasts exactly.
 
 The folder paths at the top of the post-hoc scripts are those of the computer on which the analyses were run. To rerun D1 from this repository, point its input to `../outputs/censoring/StudyC_metrics.csv`.
 

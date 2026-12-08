@@ -1,0 +1,25 @@
+policy,family,eligible,VALlogRULloss,CVlogRULloss,selected,complexity,evidence,law,replicate,observedTrainFailures
+planned,physics,1,0.00634947942839129,NaN,1,0,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+planned,physics_free,1,0.00648985242470893,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+planned,competing,1,0.00633695618311517,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+probabilistic,physics,1,0.0105687815192547,NaN,1,0,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+probabilistic,physics_free,1,0.0104851751176273,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+probabilistic,competing,1,0.0101800793366723,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,1,24
+planned,physics,1,0.0063735012442587,NaN,1,0,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+planned,physics_free,1,0.00668827527012073,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+planned,competing,1,0.00651252770051535,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+probabilistic,physics,1,0.0143877981593369,NaN,0,0,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+probabilistic,physics_free,1,0.0144887076106966,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+probabilistic,competing,1,0.0136696270601451,NaN,1,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,1,3
+planned,physics,1,0.0110274629179104,NaN,1,0,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+planned,physics_free,1,0.0107763017429311,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+planned,competing,1,0.0109627539932467,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+probabilistic,physics,1,0.0106564997453063,NaN,0,0,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+probabilistic,physics_free,1,0.0101888359679636,NaN,1,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+probabilistic,competing,1,0.0105884857578263,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,2,24
+planned,physics,1,0.011858904298839,NaN,0,0,"VAL one-SE, kappa 0 h",fatigue_matched,2,3
+planned,physics_free,1,0.0118571563045737,NaN,0,0.5,"VAL one-SE, kappa 0 h",fatigue_matched,2,3
+planned,competing,1,0.0111936973264186,NaN,1,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,2,3
+probabilistic,physics,1,0.0136825061438191,NaN,0,0,"VAL one-SE, kappa 0 h",fatigue_matched,2,3
+probabilistic,physics_free,1,0.0133622349769154,NaN,1,0.5,"VAL one-SE, kappa 1 h",fatigue_matched,2,3
+probabilistic,competing,1,0.012862432467795,NaN,0,0.7,"VAL one-SE, kappa 0 h",fatigue_matched,2,3
